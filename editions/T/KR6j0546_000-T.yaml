@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0546/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 施諸餓鬼飲食及水法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1315.xml
+    old_id: T21n1315
+hash: sha256:3f25fb226f79585757a6852656c1d7941b30ae11fa8ea3955c2f05369663e36f
