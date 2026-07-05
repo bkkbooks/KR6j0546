@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0546_000.yaml, hash: 'sha256:3f25fb226f79585757a6852656c1d7941b30ae11fa8ea3955c2f05369663e36f'}
-  - {seq: 1, filename: KR6j0546_001.yaml, hash: 'sha256:318d2216ce3c5b6244850401265a5183c644ca75bec34091e46076743157b956'}
+  - {seq: 1, filename: KR6j0546_001.yaml, hash: 'sha256:84baaffac1f492b5dbe0acad78d477dd2a81063f7447bfd87442a1cb3c784220'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0546_001.markers.yaml, hash: 'sha256:5dad8061c48682cd7ce858592434979781c4b6402a3016aa0c8c003d28002fa5'}
+  - {seq: 0, role: markers, filename: assets/KR6j0546_000.markers.yaml, hash: 'sha256:22b37b7a52dffeb8f2788929459c732a45d3f0091256a94971f5f4ca49abea63'}
+  - {seq: 1, role: markers, filename: assets/KR6j0546_001.markers.yaml, hash: 'sha256:2a2fb60a60ee6b71fe3712f3d6f04cdd3cc788259d8e54ed430671f351c18798'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 施諸餓鬼飲食及水法并手印
   type: juan
   level: 1
-hash: sha256:d5170ce165b3a1720213f9ead057e9d8cfd65aa9a4eabffb7d31b36bc3abe165
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c408b98ce552718d145785c644f57f5c03d9f20c5b1b9746b8406aa43102f942
