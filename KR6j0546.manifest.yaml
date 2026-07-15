@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0546/v1
 canonical_location: https://kanripo.org/bkk/KR6j0546/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 施諸餓鬼飲食及水法
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0546_000.yaml, hash: 'sha256:3f25fb226f79585757a6852656c1d7941b30ae11fa8ea3955c2f05369663e36f'}
-  - {seq: 1, filename: KR6j0546_001.yaml, hash: 'sha256:84baaffac1f492b5dbe0acad78d477dd2a81063f7447bfd87442a1cb3c784220'}
+  - {seq: 1, filename: KR6j0546_001.yaml, hash: 'sha256:2ac425c63a5b24c6a83aae2ff3f4f4bd3854efade2b9adde76152f3761680914'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0546_000.markers.yaml, hash: 'sha256:22b37b7a52dffeb8f2788929459c732a45d3f0091256a94971f5f4ca49abea63'}
-  - {seq: 1, role: markers, filename: assets/KR6j0546_001.markers.yaml, hash: 'sha256:2a2fb60a60ee6b71fe3712f3d6f04cdd3cc788259d8e54ed430671f351c18798'}
+  - {seq: 1, role: markers, filename: assets/KR6j0546_001.markers.yaml, hash: 'sha256:c60264bf928cb851ca2e6fad86bdaf6a2805ef02fed7bd01fa8516235576beb7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 施諸餓鬼飲食及水法并手印
   type: juan
   level: 1
-hash: sha256:c408b98ce552718d145785c644f57f5c03d9f20c5b1b9746b8406aa43102f942
+hash: sha256:873344d8e6e6c20192788fe7b92d684643c3ba37755610351f6a783b99bfc770
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
